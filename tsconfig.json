@@ -1,0 +1,12 @@
+{
+  "files": [],
+  "references": [
+    {"path":"packages/core"},
+    {"path":"packages/verb-registry"},
+    {"path":"packages/capability-router"},
+    {"path":"packages/graph-engine"},
+    {"path":"packages/validation"},
+    {"path":"packages/receipts"},
+    {"path":"packages/instruction-capital"}
+  ]
+}

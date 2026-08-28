@@ -1,0 +1,18 @@
+{
+  "name": "opslang-runtime",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Operational Language Runtime: compile human intent into routed, validated execution.",
+  "workspaces": ["apps/*", "packages/*"],
+  "scripts": {
+    "build": "tsc -b",
+    "typecheck": "tsc -b --pretty false",
+    "test": "node --test",
+    "demo": "tsx examples/demo.ts"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.2",
+    "@types/node": "^22.10.0"
+  }
+}
